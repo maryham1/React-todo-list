@@ -52,7 +52,7 @@ input[type="checkbox"]:checked::after {
   left: 6px;
   width: 5px;
   height: 10px;
-  border: solid black;
+  border: solid white;
   border-width: 0 2px 2px 0;
   transform: rotate(45deg);
 }
@@ -100,6 +100,7 @@ input[type="checkbox"]:checked::after {
 
 .color-blue {
   color: blue;
+  cursor: pointer;
 }
 /* mobile screen */
 @media (max-width: 476px) {
